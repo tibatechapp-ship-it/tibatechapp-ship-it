@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="v" x1="140" y1="170" x2="372" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10a37f"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- dark disc backdrop -->
+  <circle cx="256" cy="256" r="240" fill="url(#bg)"/>
+
+  <!-- geometric V mark, rounded stroke, teal -> blue -->
+  <path d="M140 170 L256 372 L372 170"
+        fill="none" stroke="url(#v)" stroke-width="58"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

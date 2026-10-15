@@ -8,7 +8,7 @@
 
 <a href="https://github.com/tibatechapp-ship-it"><img src="https://img.shields.io/badge/GitHub-tibatechapp--ship--it-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://gitlab.com/vixona1"><img src="https://img.shields.io/badge/GitLab-vixona1-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /></a>
-<a href="mailto:tibatechapp@gmail.com"><img src="https://img.shields.io/badge/Email-tibatechapp@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:vixonasupport@gmail.com"><img src="https://img.shields.io/badge/Support-vixonasupport@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Support" /></a>
 
 </div>
 
@@ -104,7 +104,7 @@ Our flagship, [**nexus-core**](https://github.com/tibatechapp-ship-it/nexus-core
 
 <div align="center">
 
-<a href="mailto:tibatechapp@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_us-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:vixonasupport@gmail.com"><img src="https://img.shields.io/badge/Support-Tech_support-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Support" /></a>
 <a href="https://gitlab.com/vixona1"><img src="https://img.shields.io/badge/GitLab-vixona1-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
 <a href="https://github.com/tibatechapp-ship-it"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 

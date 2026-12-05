@@ -30,11 +30,11 @@
 
 | المستودع | المجال | آخر إصدار | التوثيق |
 | :--- | :--- | :--- | :--- |
-| [nexus-core](https://github.com/tibatechapp-ship-it/nexus-core) | إطار وكلاء متعدد (20 وكيلاً مدمجاً · أسطول 106) | `v1.61.0` | [التوثيق](https://tibatechapp-ship-it.github.io/nexus-core/) |
+| [nexus-core](https://github.com/tibatechapp-ship-it/nexus-core) | إطار وكلاء متعدد Agent | `v1.61.0` | [التوثيق](https://tibatechapp-ship-it.github.io/nexus-core/) |
 | [MIZAN](https://github.com/tibatechapp-ship-it/MIZAN) | فحص أمني وأتمتة جودة | `v0.16.0` | [التوثيق](https://tibatechapp-ship-it.github.io/MIZAN/) |
 | [zyko](https://github.com/tibatechapp-ship-it/zyko) | بوابة وكلاء وAI gateway | `v0.54.1` | [التوثيق](https://tibatechapp-ship-it.github.io/zyko/) |
 | [mcp-hub](https://github.com/tibatechapp-ship-it/mcp-hub) | كتالوج MCP ذاتي الاستضافة | `v1.10.0` | [التوثيق](https://tibatechapp-ship-it.github.io/mcp-hub/) |
-| [pharma-sdl](https://github.com/tibatechapp-ship-it/pharma-sdl) | منصة اكتشاف دواء | `v0.2.0` | [التوثيق](https://tibatechapp-ship-it.github.io/pharma-sdl/) |
+| [pharma-sdl](https://github.com/tibatechapp-ship-it/pharma-sdl) | منصة اكتشاف دواء | `v0.20.0` | [التوثيق](https://tibatechapp-ship-it.github.io/pharma-sdl/) |
 | [Ali-Algomori](https://github.com/tibatechapp-ship-it/Ali-Algomori) | جيولوجيا بيانات عربية | `v0.20.0` | [المستودع](https://github.com/tibatechapp-ship-it/Ali-Algomori) |
 
 ## أرقام يمكنك التحقق منها | Verified numbers
@@ -64,9 +64,6 @@
 ## مفتوح المصدر | Open source
 
 ننشر أدواتنا تحت رخص MIT وApache-2.0. المستودعات النشطة في `nexus-core` و`MIZAN` و`zyko` و`mcp-hub` مرخّصة ومُختبَرة ومُوثّقة بالعربية والإنجليزية.
-
-
-<a href="https://vixona.github.io/vixona/"><img src="https://img.shields.io/badge/صفحة_المشاريع-2f6f5e?style=flat-square" alt="hub" /></a>
 
 ## تواصل | Contact
 
